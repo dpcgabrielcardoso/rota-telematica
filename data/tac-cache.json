@@ -1,0 +1,16 @@
+{
+  "35494475": {
+    "brand": "SAMSUNG",
+    "model": "Galaxy S26",
+    "source": "IMEI.info API",
+    "confidence": "api",
+    "checkedAt": "2026-05-22T14:11:26.442Z"
+  },
+  "35861531": {
+    "brand": "SAMSUNG",
+    "model": "Galaxy S23 FE",
+    "source": "IMEI.info API",
+    "confidence": "api",
+    "checkedAt": "2026-05-22T10:18:34.695Z"
+  }
+}
